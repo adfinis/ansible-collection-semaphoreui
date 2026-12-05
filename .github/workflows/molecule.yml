@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
 
       - name: molecule
-        uses: gofrolist/molecule-action@da82a987ad55a85b5dfe278b48798c3088134678 # v2.9.19
+        uses: gofrolist/molecule-action@a192d85b20414d15f257002f549633410a3d086c # v2.9.23
         with:
           molecule_working_dir: "${{ github.repository }}/extensions"
           molecule_args: "-s ${{ matrix.scenario }}"
