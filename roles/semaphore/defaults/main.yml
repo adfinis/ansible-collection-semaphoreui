@@ -14,11 +14,11 @@ semaphore_git_client: go_git
 # Set semaphore_version to override all tags at once (disables digest pinning).
 # semaphore_version: v2.19.8
 # renovate: datasource=docker depName=semaphoreui/semaphore
-semaphore_server_version: "v2.19.11"
-semaphore_server_digest: "sha256:ff02a82bea1f1c213f952096df64c567636b340213697ace74cfc285d31dcd37"
+semaphore_server_version: "v2.20.26"
+semaphore_server_digest: "sha256:354676eb4ccf7e0cf136a68bbe59d1bce1dce63d286af84cb212177eecb6e33e"
 # renovate: datasource=docker depName=semaphoreui/runner
-semaphore_runner_version: "v2.19.11"
-semaphore_runner_digest: "sha256:89f39470e70f5d61723a4495b8c0032fe6ee76d282cec48eae572a37b44c6302"
+semaphore_runner_version: "v2.20.26"
+semaphore_runner_digest: "sha256:a2e182c87ebc888abb8eab165d95fab9bc243781ac0ae9a265036833afb8c7a7"
 # renovate: datasource=docker depName=public.ecr.aws/semaphore/pro/server
 semaphore_pro_server_version: "v2.19.11"
 semaphore_pro_server_digest: "sha256:ff02a82bea1f1c213f952096df64c567636b340213697ace74cfc285d31dcd37"
