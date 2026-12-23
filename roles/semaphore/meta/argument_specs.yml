@@ -83,23 +83,23 @@ argument_specs:
       # renovate: datasource=docker depName=semaphoreui/semaphore
       semaphore_server_version:
         description: "Tag of the semaphoreui/semaphore image."
-        default: "v2.19.11"
+        default: "v2.20.26"
         type: str
 
       semaphore_server_digest:
         description: "Digest of the semaphoreui/semaphore image. Set to '' to only pin by tag."
-        default: "sha256:ff02a82bea1f1c213f952096df64c567636b340213697ace74cfc285d31dcd37"
+        default: "sha256:354676eb4ccf7e0cf136a68bbe59d1bce1dce63d286af84cb212177eecb6e33e"
         type: str
 
       # renovate: datasource=docker depName=semaphoreui/runner
       semaphore_runner_version:
         description: "Tag of the semaphoreui/runner image."
-        default: "v2.19.11"
+        default: "v2.20.26"
         type: str
 
       semaphore_runner_digest:
         description: "Digest of the semaphoreui/runner image. Set to '' to only pin by tag."
-        default: "sha256:89f39470e70f5d61723a4495b8c0032fe6ee76d282cec48eae572a37b44c6302"
+        default: "sha256:a2e182c87ebc888abb8eab165d95fab9bc243781ac0ae9a265036833afb8c7a7"
         type: str
 
       # renovate: datasource=docker depName=public.ecr.aws/semaphore/pro/server
